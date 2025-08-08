@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/configRootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backgroundDark">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Choose your options"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:layout_marginBottom="20dp" />
+
+        <!-- TEAM A -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:boxBackgroundMode="outline"
+            app:boxBackgroundColor="@android:color/white"
+            android:textColorHint="@color/black"
+            app:boxStrokeColor="@color/pink"
+            app:hintTextColor="@color/pink">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/teamAInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Team A Name"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:textColorHint="@color/black" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- TEAM B -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:boxBackgroundMode="outline"
+            app:boxBackgroundColor="@android:color/white"
+            android:textColorHint="@color/black"
+            app:boxStrokeColor="@color/pink"
+            app:hintTextColor="@color/pink">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/teamBInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Team B Name"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:textColorHint="@color/black" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- CATEGORY -->
+        <TextView
+            android:layout_marginTop="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Category"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:textSize="24sp" />
+
+        <Spinner
+            android:id="@+id/categorySpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/white"
+            android:padding="12dp"
+            android:textAlignment="center"
+            android:dropDownVerticalOffset="8dp"
+            android:popupBackground="@android:color/white"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:theme="@style/ThemeOverlay.MaterialComponents.Light" />
+
+        <!-- Round Time -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:color/white"
+            android:padding="12dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Round Time (seconds):"
+                android:textColor="@color/black" />
+
+            <SeekBar
+                android:id="@+id/timeSeekBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:thumbTint="@color/pink"
+                android:progressTint="@color/pink" />
+
+            <TextView
+                android:id="@+id/timeValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Selected: 90"
+                android:textColor="@color/black" />
+        </LinearLayout>
+
+        <!-- Pass Limit -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:color/white"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pass Limit:"
+                android:textColor="@color/black" />
+
+            <SeekBar
+                android:id="@+id/passSeekBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:thumbTint="@color/pink"
+                android:progressTint="@color/pink" />
+
+            <TextView
+                android:id="@+id/passValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Selected: 2"
+                android:textColor="@color/black" />
+        </LinearLayout>
+
+        <!-- Penalty Points -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:color/white"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Penalty Points:"
+                android:textColor="@color/black" />
+
+            <SeekBar
+                android:id="@+id/penaltySeekBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:thumbTint="@color/pink"
+                android:progressTint="@color/pink" />
+
+            <TextView
+                android:id="@+id/penaltyValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Selected: 1"
+                android:textColor="@color/black" />
+        </LinearLayout>
+
+        <!-- Number of Turns -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:color/white"
+            android:padding="12dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Number of Turns (Per Team):"
+                android:textColor="@color/black" />
+
+            <SeekBar
+                android:id="@+id/turnSeekBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:thumbTint="@color/pink"
+                android:progressTint="@color/pink" />
+
+            <TextView
+                android:id="@+id/turnValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Selected: 3"
+                android:textColor="@color/black" />
+        </LinearLayout>
+
+        <!-- Start Game Button -->
+        <Button
+            android:id="@+id/startGameButton"
+            android:text="Start Game"
+            android:layout_marginTop="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/pink"
+            android:textColor="@android:color/white" />
+
+    </LinearLayout>
+</ScrollView>
